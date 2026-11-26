@@ -1,4 +1,4 @@
-# Starter Git
+# Starter for Git
 
 _{description}_
 
