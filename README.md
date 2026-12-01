@@ -1,4 +1,4 @@
-# Starter for Git
+# Starter for Git <sub>— Powered by Mise</sub>
 
 _{description}_
 
