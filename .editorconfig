@@ -20,5 +20,10 @@ indent_style = tab
 indent_size = 4
 tab_width = 4
 
+[{Makefile,makefile,GNUmakefile,*.mk}]
+indent_style = tab
+indent_size = 4
+tab_width = 4
+
 [*.md]
 trim_trailing_whitespace = false
